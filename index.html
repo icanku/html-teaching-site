@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>HTML 创意实验室</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" id="skip-link">跳到主要内容</a>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="HTML 创意实验室首页">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>HTML 创意实验室</span>
+    </a>
+    <nav class="major" aria-label="主导航"><a href="#/" data-page="home">创作首页</a><a href="#/path" data-page="path">学习路线</a><a href="#/works" data-page="works">我的作品</a></nav>
+    <div class="top-actions">
+      <button id="presentation-toggle" type="button" role="switch" aria-checked="false">
+        <span class="switch-track" aria-hidden="true"></span><span>投影大字</span>
+      </button>
+      <button id="menu-toggle" type="button" aria-label="课程目录" aria-expanded="false" aria-controls="sidebar">目录</button>
+    </div>
+    <div class="reading-progress" id="reading-progress" aria-hidden="true" hidden></div>
+  </header>
+  <div id="drawer-overlay" hidden></div>
+  <aside id="sidebar" class="sidebar" aria-label="课程侧栏">
+    <nav id="course-nav" class="course-nav" aria-label="课程目录"></nav>
+    <div id="sidebar-progress" class="sidebar-progress"></div>
+  </aside>
+  <div class="page-content">
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <div id="status" class="visually-hidden" role="status"></div>
+  <noscript><p class="noscript">请启用 JavaScript 来查看课程目录、图解与互动习题。</p></noscript>
+  <script src="meta.js"></script>
+  <script src="lessons-ch2.js"></script>
+  <script src="lessons-ch3a.js"></script>
+  <script src="lessons-ch3b.js"></script>
+  <script src="lessons.js"></script>
+  <script src="diagrams.js"></script>
+  <script src="art.js"></script>
+  <script src="projects.js"></script>
+  <script src="labs.js"></script>
+  <script src="studio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
